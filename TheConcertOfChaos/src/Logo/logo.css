@@ -1,0 +1,75 @@
+.logo-wrapper {
+  width: 40%;
+  position: absolute;
+  right: clamp(20px, 4vw, 120px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+.logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.chaos-layer {
+  position: absolute;
+  top: 75%;
+  left: 25%;
+  display: flex;
+  gap: 0.3em;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes sink {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@keyframes bounce {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.chaos-letter {
+  display: inline-block;
+  width: 18%;
+}
+
+.chaos-letter--1 {
+  animation: float 10s infinite;
+}
+.chaos-letter--2 {
+  animation: sink 5s infinite;
+}
+.chaos-letter--3 {
+  animation: float 7s infinite;
+}
+.chaos-letter--4 {
+  animation: bounce 8s infinite;
+}
+.chaos-letter--5 {
+  animation: sink 4s infinite;
+}

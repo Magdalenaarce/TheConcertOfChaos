@@ -1,5 +1,4 @@
 import "./logo.css";
-import logoIcon from "../assets/TCC_logofull.svg";
 import logoFija from "../assets/TCC_partefija.svg";
 import cSvg from "../assets/TCC_C.svg";
 import hSvg from "../assets/TCC_H.svg";
